@@ -5,6 +5,7 @@ Last edited: 14 May 2026
 
 
 """
+import solver
 
 # sample Sudoku Board
 board = [
@@ -21,3 +22,18 @@ board = [
 
 for row in board:
     print(row)
+
+print(solver.findEmptyCell(board))
+
+# test the isValid function
+# print(solver.isValid(board, 1, (0, 2)))  
+# print(solver.isValid(board, 5, (0, 2))) 
+# print(solver.isValid(board, 9, (0, 2)))  
+# print(solver.isValid(board, 3, (0, 2)))  
+
+# test run for both functions. 
+position = solver.findEmptyCell(board)
+print(solver.isValid(board, 5, position))
+
+
+
